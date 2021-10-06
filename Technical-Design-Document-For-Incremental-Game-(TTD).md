@@ -3,8 +3,8 @@
 Content version history
 
 Time	        Ver	Author	     Changes/improvement
-05/10/2021	0.0	Tegar	     Pembuatan Game
-06/10/2021      0.1     Tegar        Pembuatan Save Local dan Firebase
+* 05/10/2021	0.0	Tegar	     Pembuatan Game
+* 06/10/2021    0.1     Tegar        Pembuatan Save Local dan Firebase
 			
 
 ## 1. Introduction
