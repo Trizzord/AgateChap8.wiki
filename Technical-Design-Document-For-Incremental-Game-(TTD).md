@@ -1,5 +1,12 @@
 # Technical Design Document Incremental Game
 
+Content version history
+
+Time	        Ver	Author	     Changes/improvement
+05/10/2021	0.0	Tegar	     Pembuatan Game
+06/10/2021      0.1     Tegar        Pembuatan Save Local dan Firebase
+			
+
 ## 1. Introduction
 Incremental Game ini merupakan sebuah game yang mana meminta player untuk tap-tap sebuah coin untuk mengumpulkan gold yang nanti di gunakan untuk upgrade level dan classnya. 
 
