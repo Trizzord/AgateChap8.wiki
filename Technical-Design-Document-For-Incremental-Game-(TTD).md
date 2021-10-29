@@ -95,7 +95,7 @@ Selected Implementation 1 yaitu Firebase karena belum menemukan solusi lain
 
 ### 4.2. Activity Diagram
 
-![](https://github.com/Trizzord/AgateChap8/blob/main/ActivityDiagram.jpg)
+![](https://github.com/Trizzord/AgateChap8/blob/main/ActivityDiagram2.jpg)
 
 ## 5. Administrative Data
 5.1. Cloud Firebase
