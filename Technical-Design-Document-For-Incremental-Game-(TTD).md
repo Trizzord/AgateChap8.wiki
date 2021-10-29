@@ -2,9 +2,7 @@
 
 Content version history
 
-### Time	        Ver	Author	     Changes/improvement
-1. 05/10/2021	0.0	Tegar	     Pembuatan Game
-2. 06/10/2021   0.1     Tegar        Pembuatan Save Local dan Firebase
+![](https://github.com/Trizzord/AgateChap8/blob/main/Content%20version%20history.jpg)
 			
 
 ## 1. Introduction
@@ -28,24 +26,20 @@ Target utama game ini adalah mengumpulkan gold sebanyak-banyaknya yang mana nant
 Platform/OS: Android 4.1 API level 16
 
 ### 2.2. Tools Used
-Users      tool          use            
-prog     Unity       2018.3.3f1          
-prog     Java SDK    JDK & JRE 8             
-prog     Firebase        -       
+
+![](https://github.com/Trizzord/AgateChap8/blob/main/Tool%20Used.jpg)
 
 ### 2.3. Engines & Middleware
 Game ini akan dibuat menggunakan Unity2D game engine dan Database yang digunakan menggunakan Firebase.
 
 ### 2.4. File Format
-Type     Extension       Description            
-Asset    .png            Asset gambar didalam game          
-Code     .cs             Game Script  
+
+![](https://github.com/Trizzord/AgateChap8/blob/main/File%20Format.jpg)
 
 ### 2.5. Technical Code
 _2.5.1. Technical specification_
-Type                     Description                    
-Platform             :   Android Mobile                 
-Programming language :   C# 
+
+![](https://github.com/Trizzord/AgateChap8/blob/main/Technical%20Code.jpg)
 
 ## 3. Technical Feature
 ## 3.1. Unlock Resource
